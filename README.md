@@ -10,5 +10,8 @@
 | chai.7z.004 | [下载](https://github.com/xinrandf/chai-archive/releases/download/v1.0/chai.7z.004) |
 | chai.7z.005 | [下载](https://github.com/xinrandf/chai-archive/releases/download/v1.0/chai.7z.005) |
 
+| mao-hu.7z.001 | [下载](https://github.com/xinrandf/chai-archive/releases/download/v1.0/mao-hu.7z.001) |
+| jiang.7z.001 | [下载](https://github.com/xinrandf/chai-archive/releases/download/v1.0/jiang.7z.001) |
+
 解压命令（Windows）：
 `& "C:\Program Files\7-Zip\7z.exe" x chai.7z.001`
